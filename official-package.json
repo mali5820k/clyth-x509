@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-x509",
+  "repositoryName": "clyth-x509",
+  "scope": "Restricted RSA/SHA-256 certificate verification profile.",
+  "status": "experimental"
+}

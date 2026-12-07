@@ -1,0 +1,27 @@
+{
+  "compiler": "1.0.0",
+  "credits": [
+    "Muhammad H. Ali (mali5820k)",
+    "The Mbed TLS Contributors"
+  ],
+  "dependencies": [
+    "sha256@0.1.0"
+  ],
+  "license": "MIT AND Apache-2.0",
+  "name": "x509",
+  "repository": "https://github.com/mali5820k/clyth-x509",
+  "resources": [
+    "README.md",
+    "examples/verify.clyth",
+    "tests/check.py",
+    "ExternalLicenses.json",
+    "ExternalLicenses.md",
+    "UPSTREAM_PROVENANCE.md",
+    "scripts/render-licenses.py",
+    "third-party-notices/mbedtls-sha256/1-LICENSE",
+    "third-party-notices/mbedtls-sha256/source-header-1.txt",
+    "third-party-notices/mbedtls-x509-profile/1-LICENSE",
+    "third-party-notices/mbedtls-x509-profile/source-header-1.txt"
+  ],
+  "version": "0.2.0"
+}
